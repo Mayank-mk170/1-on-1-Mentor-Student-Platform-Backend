@@ -1,4 +1,3 @@
-
 package com.mentorplatform.config;
 
 import com.mentorplatform.security.CustomUserDetailsService;
