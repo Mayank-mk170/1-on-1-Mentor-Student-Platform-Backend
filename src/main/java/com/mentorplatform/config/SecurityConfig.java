@@ -45,7 +45,9 @@ public class SecurityConfig {
 
         configuration.setAllowedOrigins(List.of(
                 "http://localhost:5173",
-                "http://localhost:5174"
+                "http://localhost:5174",
+                "https://1-on-1-mentor-student-platform-fron-ten.vercel.app"
+
         ));
 
         configuration.setAllowedMethods(List.of(
